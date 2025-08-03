@@ -1,0 +1,46 @@
+
+
+    
+
+body{
+
+    background-color: rgba(189, 25, 140, 0.548);
+    text-align: center;
+    
+
+
+
+}
+h1{
+    font-family: 'Segoe UI', Tahoma,Geneva, Verdana, sans-serif;
+    text-align: center;
+    size: 0ch;
+}
+p{
+    padding-right: 0cm;
+    font-size: larger;
+    font-style: normal;
+    text-align: inherit;
+    size: 0cap;
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
+button{
+    background-color: rgba(40, 175, 40, 0.342);
+    padding-inline: 20px;
+    height: 2;
+    cursor: pointer;
+    outline-color: blueviolet;
+    size: 0cap;
+    
+    
+}
+pre{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 0cqi;
+
+}
+

@@ -1,0 +1,44 @@
+class Rectangle:
+    def __init__(self, length, width):
+        self.length = length
+        self.width = width
+
+class Square(Rectangle):
+        def __init__(self, length, width):
+            super().__init__(length,width)
+        
+        def area(self):
+            return self.length * self.width
+
+class cube(Rectangle):
+    def __init__(self, length, width, height):
+         super().__init__(length, width)
+         self.height = height
+
+    def volume(self):
+        return self.length * self.width * self.height
+
+class Trapezium(Rectangle):
+    def __init__(self, length, width,height):
+         super().__init__(length, width)
+         self.height = height
+         
+    def area(self):
+        return 1/2 *(self.length + self.width) * self.height
+
+
+trapezium = Trapezium(30,20,15)
+square = Square(40,50)
+
+cube = cube(30,20,70)
+
+print(square.area(),"units square")
+print(cube.volume(), "cm^3")
+print(trapezium.area())
+
+
+
+
+                
+        
+
