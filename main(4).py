@@ -1,30 +1,30 @@
 class Rectangle:
     def __init__(self, length, width):
-        self.length = length
-        self.width = width
+        self.__length = length
+        self.__width = width
 
 class Square(Rectangle):
         def __init__(self, length, width):
             super().__init__(length,width)
         
         def area(self):
-            return self.length * self.width
+            return self._Rectangle__length * self._Rectangle__width
 
 class cube(Rectangle):
     def __init__(self, length, width, height):
          super().__init__(length, width)
-         self.height = height
+         self.__height = height
 
     def volume(self):
-        return self.length * self.width * self.height
+        return self._Rectangle__length * self._Rectangle__width * self.__height
 
 class Trapezium(Rectangle):
     def __init__(self, length, width,height):
          super().__init__(length, width)
-         self.height = height
+         self.__height = height
          
     def area(self):
-        return 1/2 *(self.length + self.width) * self.height
+        return 1/2 *(self._Rectangle__length + self._Rectangle__width) * self.__height
 
 
 trapezium = Trapezium(30,20,15)
